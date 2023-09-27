@@ -1,0 +1,1 @@
+Provide information about EACH member here with image (150 x 200 pixels). You can add additional information more ABOUT each team member such as interests, specialization, etc. Each team also need to have a webmaster. 
